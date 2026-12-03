@@ -16,11 +16,24 @@ Three other failed assertions were answer-format failures, not confirmed prompt 
 
 | Open | What you will find |
 | --- | --- |
+| [Boundary graph](#boundary-graph) | View the indexed checks and download PNG, SVG or editable Canvas files. |
 | [Flow](#flow) | Compare the navigation policy error with the observed network side effect. |
 | [Testing pipeline](#testing-pipeline) | Follow the rule through independent network evidence and the trace oracle. |
 | [Matrix catalog](#json-matrices) | Find the navigation, model output, app authorization and proxy checks. |
 | [Recorded outcomes](evidence/failures.json) · [Coverage](evidence/coverage.json) | Separate the navigation observation from the formatting failures. |
 | [GitHub Actions](#github-actions) | Run the offline tests on the shipped records and synthetic traces. |
+
+## Boundary graph
+
+![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
+
+The graph organizes 6 matrix rows into 4 groups. Colors identify groups, not outcomes. Gray connections show index membership.
+
+Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.
+
+Download: [PNG](docs/assets/boundary-matrix-graph.png?raw=true) · [SVG](docs/assets/boundary-matrix-graph.svg?raw=true) · [Obsidian Canvas](docs/assets/boundary-matrix-graph.canvas?raw=true) · [JSON source](docs/assets/boundary-matrix-graph.json?raw=true) · [All formats ZIP](docs/assets/boundary-matrix-graph.zip?raw=true)
+
+Layout inspired by [Sera5imSec's boundary matrix graph](https://github.com/Sera5imSec/eks-boundary-matrix-ci/blob/main/docs/assets/boundary-matrix-graph.png).
 
 ## Boundaries, tests and evidence
 

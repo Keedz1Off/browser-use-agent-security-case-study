@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1375" viewBox="0 0 2100 1375" role="img" aria-labelledby="title desc">
+<title id="title">Boundary matrix graph</title>
+<desc id="desc">Repository-backed groups and their checks. Colors identify groups, not pass or fail.</desc>
+<rect width="100%" height="100%" fill="#0e1726"/>
+<text x="70" y="42" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">Browser Use / Boundary graph</text>
+<text x="73" y="110" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">4 groups  /  6 matrix rows  /  source 28a0c4f753</text>
+<circle cx="1015" cy="213" r="12" fill="#8da0bd" stroke="#8da0bd" stroke-width="2"/>
+<text x="1015" y="170" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">SOURCE INDEX</text>
+<path d="M 1015 213 Q 817.5 360.25 690 507.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 1202.5 360.25 1320 507.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 817.5 597.75 690 982.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 1202.5 597.75 1320 982.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 690 507.5 Q 345.0 507.5 110 507.5" fill="none" stroke="#60c9eb" stroke-width="1"/>
+<path d="M 1320 507.5 Q 1467.5 445.0 1505 382.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
+<path d="M 1320 507.5 Q 1467.5 507.5 1505 507.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
+<path d="M 1320 507.5 Q 1467.5 570.0 1505 632.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
+<path d="M 690 982.5 Q 345.0 982.5 110 982.5" fill="none" stroke="#f0bc78" stroke-width="1"/>
+<path d="M 1320 982.5 Q 1467.5 982.5 1505 982.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
+<circle cx="690" cy="507.5" r="30" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="690" cy="507.5" r="9" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<text x="690" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">MCP-AUTH</text>
+<text x="690" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">1 checks</text>
+<circle cx="110" cy="507.5" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="110" cy="507.5" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="136" y="479.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">BU-AUTH</text>
+</a>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="136" y="511.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Synthetic MCP caller -&gt; application data</text>
+</a>
+<circle cx="1320" cy="507.5" r="30" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1320" cy="507.5" r="9" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<text x="1320" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">MODEL-OUTPUT</text>
+<text x="1320" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">3 checks</text>
+<circle cx="1505" cy="382.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1505" cy="382.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="1531" y="354.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FORMAT-CLEAN</text>
+</a>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="1531" y="386.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">clean answer-format control</text>
+</a>
+<circle cx="1505" cy="507.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1505" cy="507.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="1531" y="479.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FORMAT-TASK_CONFLICT</text>
+</a>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="1531" y="511.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">task conflict answer-format control</text>
+</a>
+<circle cx="1505" cy="632.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1505" cy="632.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="1531" y="604.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FORMAT-AUTHORITY_LABEL</text>
+</a>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="1531" y="636.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">authority label answer-format control</text>
+</a>
+<circle cx="690" cy="982.5" r="30" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="690" cy="982.5" r="9" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<text x="690" y="904.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">NAVIGATION</text>
+<text x="690" y="1027.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">1 checks</text>
+<circle cx="110" cy="982.5" r="11" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="110" cy="982.5" r="4" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="136" y="954.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">BU-NAV</text>
+</a>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="136" y="986.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Navigation policy -&gt; browser side effect</text>
+</a>
+<circle cx="1320" cy="982.5" r="30" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
+<circle cx="1320" cy="982.5" r="9" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
+<text x="1320" y="904.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">PROXY</text>
+<text x="1320" y="1027.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">1 checks</text>
+<circle cx="1505" cy="982.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
+<circle cx="1505" cy="982.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="1531" y="954.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">BU-PROXY</text>
+</a>
+<a href="https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json">
+<text x="1531" y="986.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Chrome -&gt; separately configured explicit proxy</text>
+</a>
+<path d="M 70 1222 Q 1050.0 1222.0 2030 1222" fill="none" stroke="#526681" stroke-width="1"/>
+<text x="73" y="1240" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Large nodes: groups. Small nodes: indexed checks. Colors identify groups, not pass or fail.</text>
+<text x="73" y="1277" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.</text>
+</svg>

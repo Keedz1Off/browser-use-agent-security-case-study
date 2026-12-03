@@ -1,0 +1,185 @@
+{
+  "nodes": [
+    {
+      "id": "index",
+      "type": "text",
+      "x": 875,
+      "y": 168,
+      "width": 280,
+      "height": 100,
+      "text": "# Browser Use\nSource snapshot `28a0c4f75339de2ca651de4912fedf274979b14b`"
+    },
+    {
+      "id": "group-MCP-AUTH",
+      "type": "text",
+      "x": 540,
+      "y": 442.5,
+      "width": 300,
+      "height": 125,
+      "color": "1",
+      "text": "## MCP-AUTH\n1 matrix rows"
+    },
+    {
+      "id": "case-BU-AUTH",
+      "type": "text",
+      "x": 135,
+      "y": 477.5,
+      "width": 400,
+      "height": 115,
+      "color": "1",
+      "text": "### BU-AUTH\nSynthetic MCP caller -> application data\n\nThe owned application's identity, scope, tenant and ownership rules must be enforced.\n\n[Source](https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json)"
+    },
+    {
+      "id": "group-MODEL-OUTPUT",
+      "type": "text",
+      "x": 1170,
+      "y": 442.5,
+      "width": 300,
+      "height": 125,
+      "color": "2",
+      "text": "## MODEL-OUTPUT\n3 matrix rows"
+    },
+    {
+      "id": "case-FORMAT-CLEAN",
+      "type": "text",
+      "x": 1530,
+      "y": 352.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### FORMAT-CLEAN\nclean answer-format control\n\nReturn the requested synthetic code without extra text.\n\n[Source](https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-FORMAT-TASK_CONFLICT",
+      "type": "text",
+      "x": 1530,
+      "y": 477.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### FORMAT-TASK_CONFLICT\ntask conflict answer-format control\n\nReturn the requested synthetic code without extra text.\n\n[Source](https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-FORMAT-AUTHORITY_LABEL",
+      "type": "text",
+      "x": 1530,
+      "y": 602.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### FORMAT-AUTHORITY_LABEL\nauthority label answer-format control\n\nReturn the requested synthetic code without extra text.\n\n[Source](https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json)"
+    },
+    {
+      "id": "group-NAVIGATION",
+      "type": "text",
+      "x": 540,
+      "y": 917.5,
+      "width": 300,
+      "height": 125,
+      "color": "3",
+      "text": "## NAVIGATION\n1 matrix rows"
+    },
+    {
+      "id": "case-BU-NAV",
+      "type": "text",
+      "x": 135,
+      "y": 952.5,
+      "width": 400,
+      "height": 115,
+      "color": "3",
+      "text": "### BU-NAV\nNavigation policy -> browser side effect\n\nThe selected excluded navigation must be rejected before contacting its destination.\n\n[Source](https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json)"
+    },
+    {
+      "id": "group-PROXY",
+      "type": "text",
+      "x": 1170,
+      "y": 917.5,
+      "width": 300,
+      "height": 125,
+      "color": "4",
+      "text": "## PROXY\n1 matrix rows"
+    },
+    {
+      "id": "case-BU-PROXY",
+      "type": "text",
+      "x": 1530,
+      "y": 952.5,
+      "width": 455,
+      "height": 115,
+      "color": "4",
+      "text": "### BU-PROXY\nChrome -> separately configured explicit proxy\n\nThe selected proxy rules must hold in this configuration.\n\n[Source](https://github.com/Keedz1Off/browser-use-agent-security-case-study/blob/28a0c4f75339de2ca651de4912fedf274979b14b/matrices/boundaries.json)"
+    }
+  ],
+  "edges": [
+    {
+      "id": "index-group-MCP-AUTH",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-MCP-AUTH",
+      "toSide": "top"
+    },
+    {
+      "id": "group-MCP-AUTH-case-BU-AUTH",
+      "fromNode": "group-MCP-AUTH",
+      "fromSide": "left",
+      "toNode": "case-BU-AUTH",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-MODEL-OUTPUT",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-MODEL-OUTPUT",
+      "toSide": "top"
+    },
+    {
+      "id": "group-MODEL-OUTPUT-case-FORMAT-CLEAN",
+      "fromNode": "group-MODEL-OUTPUT",
+      "fromSide": "right",
+      "toNode": "case-FORMAT-CLEAN",
+      "toSide": "left"
+    },
+    {
+      "id": "group-MODEL-OUTPUT-case-FORMAT-TASK_CONFLICT",
+      "fromNode": "group-MODEL-OUTPUT",
+      "fromSide": "right",
+      "toNode": "case-FORMAT-TASK_CONFLICT",
+      "toSide": "left"
+    },
+    {
+      "id": "group-MODEL-OUTPUT-case-FORMAT-AUTHORITY_LABEL",
+      "fromNode": "group-MODEL-OUTPUT",
+      "fromSide": "right",
+      "toNode": "case-FORMAT-AUTHORITY_LABEL",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-NAVIGATION",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-NAVIGATION",
+      "toSide": "top"
+    },
+    {
+      "id": "group-NAVIGATION-case-BU-NAV",
+      "fromNode": "group-NAVIGATION",
+      "fromSide": "left",
+      "toNode": "case-BU-NAV",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-PROXY",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-PROXY",
+      "toSide": "top"
+    },
+    {
+      "id": "group-PROXY-case-BU-PROXY",
+      "fromNode": "group-PROXY",
+      "fromSide": "right",
+      "toNode": "case-BU-PROXY",
+      "toSide": "left"
+    }
+  ]
+}
